@@ -211,6 +211,9 @@ main, header, footer { position: relative; z-index: 1; }
 .closing-actions { display: grid; gap: 14px; justify-items: start; }
 .price { display: grid; gap: 2px; }
 .price small { font-size: 13px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; }
+.price .was { display: flex; align-items: baseline; gap: 8px; margin-top: 6px; font-size: 14px; font-weight: 700; color: color-mix(in srgb, var(--night) 75%, var(--potion)); }
+.price .was s { font-size: 22px; color: var(--night); text-decoration-color: var(--coral); text-decoration-thickness: 3px; }
+.hero-price s { color: var(--mist); text-decoration-color: var(--coral); text-decoration-thickness: 2px; }
 .price strong { font-family: var(--f-display); font-weight: 800; font-size: clamp(44px, 6vw, 60px); line-height: 1; font-variant-numeric: tabular-nums; }
 .price span { font-size: 15px; font-weight: 600; }
 .hero-price { font-size: 15px; color: var(--mist); }
@@ -278,7 +281,7 @@ footer { padding-block: 24px 40px; color: var(--mist); font-size: 13px; text-ali
         </a>
         <a class="btn ghost" href="#hasil">Lihat 10 hasil render</a>
       </div>
-      <p class="hero-price">Cukup <b>Rp249.000</b>, sekali investasi untuk akses akun privat premium seumur hidup.</p>
+      <p class="hero-price">Dari <s>Rp799.000</s>, cukup <b>Rp249.000</b>, sekali investasi untuk akses akun privat premium seumur hidup.</p>
     </div>
     <figure style="margin:0; justify-self:center; width:100%; display:grid; justify-items:center;">
       <div class="phone">
@@ -333,7 +336,7 @@ footer { padding-block: 24px 40px; color: var(--mist); font-size: 13px; text-ali
         </ul>
       </div>
       <div class="closing-actions">
-        <div class="price"><small>Investasi Akun Privat Premium</small><strong>Rp249.000</strong><span>Sekali investasi · akses akun privat seumur hidup</span></div>
+        <div class="price"><small>Investasi Akun Privat Premium</small><div class="was">Normal <s>Rp799.000</s></div><strong>Rp249.000</strong><span>Sekali investasi · akses akun privat seumur hidup</span></div>
         <a class="btn dark" id="wa-btn" href="#gabung" data-wa>
           <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2s-1 .3-3.4-.7a11.6 11.6 0 0 1-4.5-4c-.4-.5-1-1.7-1-2.8s.6-1.8.9-2 .5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .6l-.4.6-.4.4c-.1.1-.3.3-.1.6a8.5 8.5 0 0 0 1.6 2 7.7 7.7 0 0 0 2.3 1.4c.3.1.5.1.7-.1l.9-1.1c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.5.3a2.3 2.3 0 0 1-.1 1.3Z"/></svg>
           Chat via WhatsApp
